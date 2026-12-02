@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T18:26:06+00:00",
+ "updatedAt": "2026-12-02T18:30:00+00:00",
  "errors": [],
  "facilities": {
   "yorkton": {
@@ -11,9 +11,9 @@
       "start": "2026-11-19",
       "end": "2026-12-18",
       "basis": -20.0,
-      "futures": 778.5,
+      "futures": 778.0,
       "futuresSymbol": "RSF27",
-      "price": 758.5,
+      "price": 758.0,
       "unit": "MT",
       "currency": "CAD",
       "buPerUnit": 44.092
@@ -23,9 +23,9 @@
       "start": "2027-01-01",
       "end": "2027-01-31",
       "basis": 7.0,
-      "futures": 778.5,
+      "futures": 778.0,
       "futuresSymbol": "RSF27",
-      "price": 785.5,
+      "price": 785.0,
       "unit": "MT",
       "currency": "CAD",
       "buPerUnit": 44.092
@@ -35,9 +35,9 @@
       "start": "2027-02-01",
       "end": "2027-02-28",
       "basis": -15.0,
-      "futures": 789.2,
+      "futures": 788.8,
       "futuresSymbol": "RSH27",
-      "price": 774.2,
+      "price": 773.8,
       "unit": "MT",
       "currency": "CAD",
       "buPerUnit": 44.092
@@ -47,9 +47,9 @@
       "start": "2027-03-01",
       "end": "2027-03-31",
       "basis": -15.0,
-      "futures": 789.2,
+      "futures": 788.8,
       "futuresSymbol": "RSH27",
-      "price": 774.2,
+      "price": 773.8,
       "unit": "MT",
       "currency": "CAD",
       "buPerUnit": 44.092
@@ -133,9 +133,9 @@
       "start": "2027-02-01",
       "end": "2027-02-28",
       "basis": 53.0,
-      "futures": 789.2,
+      "futures": 788.8,
       "futuresSymbol": "RSH27",
-      "price": 842.2,
+      "price": 841.8,
       "unit": "MT",
       "currency": "CAD",
       "buPerUnit": 44.092
@@ -145,9 +145,9 @@
       "start": "2027-03-01",
       "end": "2027-03-31",
       "basis": 55.0,
-      "futures": 789.2,
+      "futures": 788.8,
       "futuresSymbol": "RSH27",
-      "price": 844.2,
+      "price": 843.8,
       "unit": "MT",
       "currency": "CAD",
       "buPerUnit": 44.092
@@ -210,9 +210,9 @@
       "open": 779.0,
       "high": 789.3,
       "low": 777.3,
-      "last": 778.5,
-      "change": -0.5,
-      "time": "2026-12-02T12:15:12.437+00:00"
+      "last": 778.0,
+      "change": -1.0,
+      "time": "2026-12-02T12:19:09.842+00:00"
      },
      {
       "month": "Mar 27",
@@ -220,9 +220,9 @@
       "open": 789.0,
       "high": 798.9,
       "low": 787.8,
-      "last": 789.2,
-      "change": 0.6,
-      "time": "2026-12-02T12:15:10.433+00:00"
+      "last": 788.7,
+      "change": 0.1,
+      "time": "2026-12-02T12:19:09.599+00:00"
      },
      {
       "month": "May 27",
@@ -232,7 +232,7 @@
       "low": 794.8,
       "last": 796.0,
       "change": 0.4,
-      "time": "2026-12-02T12:15:12.434+00:00"
+      "time": "2026-12-02T12:18:57.916+00:00"
      },
      {
       "month": "Jul 27",
@@ -242,7 +242,7 @@
       "low": 795.0,
       "last": 795.9,
       "change": -0.1,
-      "time": "2026-12-02T12:15:12.434+00:00"
+      "time": "2026-12-02T12:18:57.916+00:00"
      },
      {
       "month": "Nov 27",
@@ -252,7 +252,7 @@
       "low": 771.8,
       "last": 772.2,
       "change": -0.3,
-      "time": "2026-12-02T12:15:12.434+00:00"
+      "time": "2026-12-02T12:18:57.916+00:00"
      },
      {
       "month": "Jan 28",
@@ -262,7 +262,7 @@
       "low": 780.0,
       "last": 783.8,
       "change": 8.6,
-      "time": "2026-12-02T12:15:12.431+00:00"
+      "time": "2026-12-02T12:18:57.916+00:00"
      },
      {
       "month": "Mar 28",
@@ -272,7 +272,7 @@
       "low": 785.3,
       "last": 785.3,
       "change": 8.5,
-      "time": "2026-12-02T12:15:12.434+00:00"
+      "time": "2026-12-02T12:18:57.916+00:00"
      }
     ]
    }
