@@ -1,6 +1,6 @@
 /* LDC Basis Tracker theme: orange on black. Light or dark is picked with the header button
    (html[data-theme]); with no choice it follows the iPhone setting.
-   The header bar is black with orange lettering in both. */
+   The header bar follows the theme too: white in light, black in dark, orange lettering in both. */
 :root {
   --bg: #f2f1ef;
   --surface: #ffffff;
@@ -10,8 +10,10 @@
   --text: #1f2023;
   --muted: #66686d;
   --line: #dcdad6;
-  --bar: #000000;        /* header bar */
-  --bar-ink: #f28c28;    /* header lettering */
+  --bar: #ffffff;        /* header bar */
+  --bar-ink: #d26f0f;    /* header lettering */
+  --bar-track: #e8e7e4;  /* crop switch track in the header */
+  --bar-press: rgba(0,0,0,.08);
   --tabbar: #ffffff;
   --brand: #d26f0f;      /* orange accents: active tab, buttons, charts */
   --brand-ink: #ffffff;  /* text on orange buttons */
@@ -22,6 +24,7 @@
   --warn-ink: #7a3d00;
   --radius: 14px;
   --tabbar-h: 58px;
+  --bar-gap: 22px;       /* space between the status bar and the header controls */
   color-scheme: light;
 }
 /* Dark palette. Kept in two identical blocks: one for "follow the phone", one for "Dark" in Settings. */
@@ -37,6 +40,8 @@
     --line: #34363a;
     --bar: #000000;
     --bar-ink: #f28c28;
+    --bar-track: rgba(255,255,255,.12);
+    --bar-press: rgba(255,255,255,.15);
     --tabbar: #000000;
     --brand: #f28c28;
     --brand-ink: #0d0d0e;
@@ -59,6 +64,8 @@
   --line: #34363a;
   --bar: #000000;
   --bar-ink: #f28c28;
+  --bar-track: rgba(255,255,255,.12);
+  --bar-press: rgba(255,255,255,.15);
   --tabbar: #000000;
   --brand: #f28c28;
   --brand-ink: #0d0d0e;
@@ -95,7 +102,8 @@ body {
 .topbar {
   position: sticky; top: 0; z-index: 5;
   display: flex; align-items: center; gap: 4px;
-  padding: calc(env(safe-area-inset-top) + 8px) 12px 8px 16px;
+  /* Extra room above the controls keeps them clear of iOS's blurred status-bar strip. */
+  padding: calc(env(safe-area-inset-top) + var(--bar-gap)) 12px 8px 16px;
   background: var(--bar); color: var(--bar-ink);
 }
 .topbar h1 { flex: 1; margin: 0; font-size: 20px; font-weight: 700; letter-spacing: -.01em; }
@@ -103,7 +111,7 @@ body {
   width: 40px; height: 40px; border: 0; border-radius: 10px;
   background: transparent; color: inherit; display: grid; place-items: center;
 }
-.icon-btn:active { background: rgba(255,255,255,.15); }
+.icon-btn:active { background: var(--bar-press); }
 .icon-btn svg, .tabbar svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .icon-btn.spin svg { animation: spin 1s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
@@ -132,7 +140,7 @@ h3 { font-size: 16px; margin: 0 0 8px; }
 .card {
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
   padding: 14px; margin: 12px 0;
-  scroll-margin-top: calc(env(safe-area-inset-top) + 72px); /* clear the sticky header */
+  scroll-margin-top: calc(env(safe-area-inset-top) + var(--bar-gap) + 64px); /* clear the sticky header */
 }
 .card.tight { padding: 0; overflow: hidden; }
 .card.flash { animation: flash 1.6s ease-out; }
@@ -252,12 +260,12 @@ select {
 
 /* Top-bar crop switch + unit button ------------------------------------- */
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.crop { flex: 1; display: flex; gap: 3px; padding: 3px; margin-right: 6px; max-width: 320px; border-radius: 11px; background: rgba(255,255,255,.12); }
+.crop { flex: 1; display: flex; gap: 3px; padding: 3px; margin-right: 6px; max-width: 320px; border-radius: 11px; background: var(--bar-track); }
 .crop button {
   flex: 1; border: 0; border-radius: 8px; padding: 8px 6px; background: transparent;
   color: var(--bar-ink); font: inherit; font-size: 16px; font-weight: 700; white-space: nowrap; cursor: pointer;
 }
-.crop button.on { background: var(--bar-ink); color: #000; }
+.crop button.on { background: var(--bar-ink); color: var(--brand-ink); }
 .unit-btn { width: auto; min-width: 48px; padding: 0 8px; font: inherit; font-size: 13px; font-weight: 800; letter-spacing: -.01em; border: 1.5px solid currentColor; height: 32px; border-radius: 9px; }
 
 /* Collapsible record tables --------------------------------------------- */
@@ -283,7 +291,8 @@ main { padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16
 @media (orientation: landscape) and (max-height: 500px) {
   :root { --tabbar-h: 46px; }
   .tabbar a { flex-direction: row; gap: 6px; font-size: 13px; }
-  .topbar { padding-top: calc(env(safe-area-inset-top) + 4px); padding-bottom: 4px; }
+  :root { --bar-gap: 4px; }
+  .topbar { padding-bottom: 4px; }
   .crop button { padding: 6px; }
 }
 
@@ -299,13 +308,27 @@ main { padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16
 .chart .bars { fill: none; stroke-width: 1.5; stroke-linecap: butt; }
 .chart .bars.s1 { stroke: var(--brand); }
 
-/* Bids table: compact so all posted months fit one phone screen. */
-table.bids td { padding-top: 6px; padding-bottom: 6px; line-height: 1.25; }
-table.bids th { padding-top: 8px; padding-bottom: 8px; }
+/* Bids table: compact so all posted months, and all four columns, fit one phone screen. */
+table.bids th, table.bids td { padding: 6px 5px; }
+table.bids th:first-child, table.bids td:first-child { padding-left: 12px; }
+table.bids th:last-child, table.bids td:last-child { padding-right: 12px; }
+table.bids td { line-height: 1.25; }
+table.bids th { padding-top: 8px; padding-bottom: 8px; font-size: 11px; letter-spacing: .02em; }
+/* Long delivery names ("DEL'D GERALD SASK") wrap instead of pushing Cash off screen. */
+table.bids td:first-child { white-space: normal; overflow-wrap: anywhere; font-size: 15px; min-width: 6.9em; }
+table.bids td .big { font-size: 16px; }
+table.bids td small { font-size: 11.5px; }
 table.bids .since { color: var(--muted); }
+@media (max-width: 400px) {
+  table.bids th, table.bids td { padding-left: 3px; padding-right: 3px; }
+  table.bids th:first-child, table.bids td:first-child { padding-left: 10px; }
+  table.bids th:last-child, table.bids td:last-child { padding-right: 10px; }
+  table.bids td small { font-size: 11px; } table.bids td .big { font-size: 15px; }
+  table.bids td:first-child { font-size: 14px; min-width: 0; }
+}
 
 /* Month detail on the Basis tab: land below the sticky top bar when a row opens it. */
-.month { display: block; scroll-margin-top: 64px; }
+.month { display: block; scroll-margin-top: calc(var(--bar-gap) + 56px); }
 
 /* Values box: shows over the chart only while it's touched or hovered. */
 .plot { position: relative; }
@@ -384,7 +407,7 @@ html.focused, html.focused body { overflow: hidden; }
 .focus .gear circle { fill: var(--surface-2); }
 
 /* Debug page (top-bar pulse icon) ---------------------------------------- */
-#debug-btn.on { background: rgba(255,255,255,.15); }
+#debug-btn.on { background: var(--bar-press); }
 .debug-h { font-size: 18px; margin: 14px 0 0; }
 .kv { display: flex; justify-content: space-between; gap: 12px; padding: 4px 0; font-size: 14px; }
 .kv b { text-align: right; }
@@ -409,7 +432,7 @@ html.focused, html.focused body { overflow: hidden; }
 .debug-times .run.night { opacity: .55; font-style: italic; }
 
 /* Plots page sections: start collapsed, tap the heading to open. */
-.section { margin: 12px 0; scroll-margin-top: calc(env(safe-area-inset-top) + 72px); }
+.section { margin: 12px 0; scroll-margin-top: calc(env(safe-area-inset-top) + var(--bar-gap) + 64px); }
 .section > summary { display: flex; align-items: center; gap: 6px; padding: 12px 14px; cursor: pointer; list-style: none;
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); font-weight: 700; font-size: 15px; }
 .section > summary::-webkit-details-marker { display: none; }

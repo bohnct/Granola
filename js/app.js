@@ -3,7 +3,7 @@ import * as data from './data.js';
 import * as prefs from './prefs.js';
 import { COMMODITIES } from './config.js';
 import { h, timeAgo, toast } from './ui.js';
-import { getTheme, setTheme } from './theme.js';
+import { getTheme, setTheme, syncBarColor } from './theme.js';
 import bids from './bids.js';
 import basis from './basis.js';
 import debug from './debug.js';
@@ -128,6 +128,7 @@ function start() {
   // Refresh when the app comes back to the foreground.
   document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); });
 
+  syncBarColor();
   render();
   refresh();
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});

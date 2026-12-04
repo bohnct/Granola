@@ -35,7 +35,7 @@ function table(com, hist) {
   const div = prefs.unitDiv(com);
   // Two lines per row so every posted month fits on one phone screen.
   return h('div', { class: 'card tight scroll-x' }, h('table', { class: 'bids' },
-      h('thead', {}, h('tr', {}, h('th', {}, 'Delivery'), h('th', {}, 'Futures'), h('th', {}, 'Basis'), h('th', {}, `Cash ${prefs.unitLabel()}`))),
+      h('thead', {}, h('tr', {}, h('th', {}, 'Delivery'), h('th', {}, 'Futures'), h('th', {}, 'Basis'), h('th', {}, 'Cash'))),
       h('tbody', {}, bids.map((b) => {
         const rows = hist[b.label] ?? [];
         // Compare with the last saved day before today's row.
