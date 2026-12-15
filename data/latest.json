@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T09:59:22+00:00",
+ "updatedAt": "2026-12-15T16:58:24+00:00",
  "errors": [],
  "facilities": {
   "yorkton": {
@@ -10,10 +10,10 @@
       "label": "JAN'27",
       "start": "2027-01-01",
       "end": "2027-01-31",
-      "basis": 2.0,
-      "futures": 745.2,
-      "futuresSymbol": "RSF27",
-      "price": 747.2,
+      "basis": -12.0,
+      "futures": 741.7,
+      "futuresSymbol": "RSH27",
+      "price": 729.7,
       "unit": "MT",
       "currency": "CAD",
       "buPerUnit": 44.092
@@ -22,10 +22,10 @@
       "label": "FEB'27",
       "start": "2027-02-01",
       "end": "2027-02-28",
-      "basis": -15.0,
-      "futures": 755.4,
+      "basis": -10.0,
+      "futures": 741.7,
       "futuresSymbol": "RSH27",
-      "price": 740.4,
+      "price": 731.7,
       "unit": "MT",
       "currency": "CAD",
       "buPerUnit": 44.092
@@ -34,10 +34,10 @@
       "label": "MAR'27",
       "start": "2027-03-01",
       "end": "2027-03-31",
-      "basis": -15.0,
-      "futures": 755.4,
+      "basis": -10.0,
+      "futures": 741.7,
       "futuresSymbol": "RSH27",
-      "price": 740.4,
+      "price": 731.7,
       "unit": "MT",
       "currency": "CAD",
       "buPerUnit": 44.092
@@ -47,9 +47,9 @@
       "start": "2027-04-01",
       "end": "2027-04-30",
       "basis": -15.0,
-      "futures": 762.4,
+      "futures": 749.7,
       "futuresSymbol": "RSK27",
-      "price": 747.4,
+      "price": 734.7,
       "unit": "MT",
       "currency": "CAD",
       "buPerUnit": 44.092
@@ -59,9 +59,9 @@
       "start": "2027-05-01",
       "end": "2027-05-31",
       "basis": -15.0,
-      "futures": 762.4,
+      "futures": 749.7,
       "futuresSymbol": "RSK27",
-      "price": 747.4,
+      "price": 734.7,
       "unit": "MT",
       "currency": "CAD",
       "buPerUnit": 44.092
@@ -71,9 +71,9 @@
       "start": "2027-06-01",
       "end": "2027-06-30",
       "basis": -15.0,
-      "futures": 763.9,
+      "futures": 751.5,
       "futuresSymbol": "RSN27",
-      "price": 748.9,
+      "price": 736.5,
       "unit": "MT",
       "currency": "CAD",
       "buPerUnit": 44.092
@@ -83,9 +83,9 @@
       "start": "2027-07-01",
       "end": "2027-07-31",
       "basis": -15.0,
-      "futures": 763.9,
+      "futures": 751.5,
       "futuresSymbol": "RSN27",
-      "price": 748.9,
+      "price": 736.5,
       "unit": "MT",
       "currency": "CAD",
       "buPerUnit": 44.092
@@ -95,9 +95,9 @@
       "start": "2027-09-01",
       "end": "2027-09-30",
       "basis": -20.0,
-      "futures": 738.9,
+      "futures": 725.4,
       "futuresSymbol": "RSX27",
-      "price": 718.9,
+      "price": 705.4,
       "unit": "MT",
       "currency": "CAD",
       "buPerUnit": 44.092
@@ -107,9 +107,9 @@
       "start": "2027-10-01",
       "end": "2027-10-31",
       "basis": -20.0,
-      "futures": 738.9,
+      "futures": 725.4,
       "futuresSymbol": "RSX27",
-      "price": 718.9,
+      "price": 705.4,
       "unit": "MT",
       "currency": "CAD",
       "buPerUnit": 44.092
@@ -120,10 +120,10 @@
       "label": "MAR'27",
       "start": "2027-03-01",
       "end": "2027-03-31",
-      "basis": 55.0,
-      "futures": 755.4,
+      "basis": 60.0,
+      "futures": 741.7,
       "futuresSymbol": "RSH27",
-      "price": 810.4,
+      "price": 801.7,
       "unit": "MT",
       "currency": "CAD",
       "buPerUnit": 44.092
@@ -133,9 +133,9 @@
       "start": "2027-04-01",
       "end": "2027-04-30",
       "basis": 53.0,
-      "futures": 762.4,
+      "futures": 749.7,
       "futuresSymbol": "RSK27",
-      "price": 815.4,
+      "price": 802.7,
       "unit": "MT",
       "currency": "CAD",
       "buPerUnit": 44.092
@@ -145,9 +145,9 @@
       "start": "2027-05-01",
       "end": "2027-05-31",
       "basis": 55.0,
-      "futures": 762.4,
+      "futures": 749.7,
       "futuresSymbol": "RSK27",
-      "price": 817.4,
+      "price": 804.7,
       "unit": "MT",
       "currency": "CAD",
       "buPerUnit": 44.092
@@ -157,9 +157,9 @@
       "start": "2027-06-01",
       "end": "2027-06-30",
       "basis": 53.0,
-      "futures": 763.9,
+      "futures": 751.5,
       "futuresSymbol": "RSN27",
-      "price": 816.9,
+      "price": 804.5,
       "unit": "MT",
       "currency": "CAD",
       "buPerUnit": 44.092
@@ -169,9 +169,9 @@
       "start": "2027-07-01",
       "end": "2027-07-31",
       "basis": 55.0,
-      "futures": 763.9,
+      "futures": 751.5,
       "futuresSymbol": "RSN27",
-      "price": 818.9,
+      "price": 806.5,
       "unit": "MT",
       "currency": "CAD",
       "buPerUnit": 44.092
@@ -185,40 +185,40 @@
       "symbol": "RSF27",
       "open": 747.8,
       "high": 750.1,
-      "low": 744.0,
-      "last": 745.2,
-      "change": -2.1,
-      "time": "2026-12-14T13:24:26.201+00:00"
+      "low": 730.3,
+      "last": 730.8,
+      "change": -16.5,
+      "time": "2026-12-15T10:48:15.141+00:00"
      },
      {
       "month": "Mar 27",
       "symbol": "RSH27",
       "open": 758.0,
       "high": 760.4,
-      "low": 754.1,
-      "last": 755.4,
-      "change": -2.2,
-      "time": "2026-12-14T13:24:26.201+00:00"
+      "low": 741.3,
+      "last": 741.7,
+      "change": -15.9,
+      "time": "2026-12-15T10:48:15.141+00:00"
      },
      {
       "month": "May 27",
       "symbol": "RSK27",
       "open": 766.2,
       "high": 767.3,
-      "low": 761.6,
-      "last": 762.4,
-      "change": -2.7,
-      "time": "2026-12-14T13:24:26.201+00:00"
+      "low": 749.2,
+      "last": 749.7,
+      "change": -15.4,
+      "time": "2026-12-15T10:48:21.646+00:00"
      },
      {
       "month": "Jul 27",
       "symbol": "RSN27",
       "open": 765.9,
       "high": 768.2,
-      "low": 763.9,
-      "last": 763.9,
-      "change": -2.8,
-      "time": "2026-12-14T13:24:26.201+00:00"
+      "low": 750.8,
+      "last": 751.5,
+      "change": -15.2,
+      "time": "2026-12-15T10:48:21.646+00:00"
      },
      {
       "month": "Sep 27",
@@ -228,27 +228,27 @@
       "low": 792.1,
       "last": 776.0,
       "change": -10.9,
-      "time": "2026-12-14T13:24:26.201+00:00"
+      "time": "2026-12-15T10:48:14.224+00:00"
      },
      {
       "month": "Nov 27",
       "symbol": "RSX27",
       "open": 736.2,
       "high": 738.9,
-      "low": 736.2,
-      "last": 738.9,
-      "change": 0.0,
-      "time": "2026-12-14T13:24:26.201+00:00"
+      "low": 725.2,
+      "last": 725.4,
+      "change": -13.5,
+      "time": "2026-12-15T10:45:07.529+00:00"
      },
      {
       "month": "Jan 28",
       "symbol": "RSF28",
-      "open": 751.5,
-      "high": 751.5,
-      "low": 750.1,
-      "last": 742.9,
-      "change": -14.7,
-      "time": "2026-12-14T13:24:26.201+00:00"
+      "open": 734.5,
+      "high": 734.5,
+      "low": 734.5,
+      "last": 734.5,
+      "change": -8.4,
+      "time": "2026-12-15T10:44:59.351+00:00"
      }
     ]
    }
